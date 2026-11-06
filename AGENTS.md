@@ -9,4 +9,4 @@
 
 ## Check
 
-`npm test && npm run typecheck`
+`npm run build:data && npm test && npm run typecheck`
