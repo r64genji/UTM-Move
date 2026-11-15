@@ -1,11 +1,11 @@
 {
-  "tracks": 17,
-  "points": 1620,
+  "tracks": 19,
+  "points": 2384,
   "all": {
-    "kmh": 5.04,
-    "mps": 1.399,
-    "p25Kmh": 2.84,
-    "p75Kmh": 6.64
+    "kmh": 4.35,
+    "mps": 1.207,
+    "p25Kmh": 3.15,
+    "p75Kmh": 5.99
   },
   "slopeBands": null,
   "note": "Points at 2-8 km/h only (standing and vehicles removed). No elevation in OSM trackpoints, so no slope bands."
